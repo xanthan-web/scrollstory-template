@@ -41,7 +41,7 @@ The [ScrollStory documentation](docs/scrollstories/) shows every component with 
 
 ## Start Editing!
 
-If you're not familiar with [editing your site on GitHub](docs/getting-started/editing-in-github.md), read through the directions on how to do that. 
+If you're not familiar with [editing your site on GitHub](docs/getting-started/first-edit), read through the directions on how to do that. 
 
 
 
@@ -126,7 +126,7 @@ relative to the page.
 ### Xanthan Documentation
 - **Browse local docs**: `/docs/` folder in your repository
 - **ScrollStory guides**: `/docs/scrollstories/` for detailed scrolling techniques
-- **Online docs**: [xanthan-web.github.io/xanthan/docs/](https://xanthan-web.github.io/xanthan/docs/)
+- **Online docs**: [xanthan-web.github.io/docs/](https://xanthan-web.github.io/docs/)
 
 ### AI Assistance
 Use AI tools like Claude or ChatGPT for help:
@@ -134,7 +134,7 @@ Use AI tools like Claude or ChatGPT for help:
 - "Can you help me add a new scrolling section?"
 - "How do I fix this error in my code?"
 
-See the [Using AI Assistance](https://xanthan-web.github.io/xanthan/docs/content-design/using-ai-assistance) guide for tips.
+See the [Using AI](docs/using-ai/) guide for tips.
 
 
 
@@ -147,4 +147,4 @@ Once you're comfortable working with your site:
  
 ---
 
-**Questions?** Check the [Xanthan documentation](https://xanthan-web.github.io/xanthan/) or [report an issue](https://github.com/xanthan-web/scrollstory-template/issues).
+**Questions?** Check the [Xanthan documentation](https://xanthan-web.github.io/docs/) or [report an issue](https://github.com/xanthan-web/scrollstory-template/issues).

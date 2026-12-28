@@ -13,7 +13,7 @@ The ScrollStory template gives you a working example to edit rather than build f
 1. Click **"Use this template"** on GitHub to create your own repository
 2. Enable GitHub Pages in Settings → Pages (source: **Deploy from a branch**, then `main`)
 3. In your repository, open `index.md` — this **is** the essay, and the page a visitor lands on. Change the title and header image at the top, then work down through the scrollyboxes. `instructions.md` walks through it.
-4. Edit `_config.yml` to set your site's `title` and `baseurl`
+4. Edit `_config.yml` to set your site's `title`
 
 Your site will be live at `YOUR-USERNAME.github.io/REPO-NAME` within a minute or two of enabling Pages.
 
@@ -46,7 +46,7 @@ This template is one of five maintained distributions of the [Xanthan](https://g
 | [Museum Exhibit](https://github.com/xanthan-web/museum-exhibit-template) | Objects curated into themed rooms, with essays and guided routes |
 | **ScrollStory** | Single immersive scrolling narrative |
 
-Framework updates sync automatically from the main Xanthan repository. `XANTHAN_CHANGELOG.md` tracks what changed with each sync.
+Your copy is yours, and it stays as it is: later changes to Xanthan do not reach it. [Site Structure](https://xanthan-web.github.io/docs/reference/site-structure#getting-a-newer-version-of-xanthan) explains how to bring in a newer version if you want one. `XANTHAN_CHANGELOG.md` lists what has changed in the framework.
 
 ## Troubleshooting
 

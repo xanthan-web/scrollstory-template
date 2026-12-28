@@ -90,7 +90,7 @@ title: Your Essay Title
 ### Replacing Sample Content
 
 1. **Edit the text** in `index.md`
-   - Keep the special tags (like `{% include scrollybox/bg.html %}`)
+   - Keep the special tags (like `{% raw %}{% include scrollybox/bg.html %}{% endraw %}`)
    - Replace the text inside scrollboxes with your content
    - Update image paths to point to your own images
 
@@ -99,7 +99,7 @@ title: Your Essay Title
    - Use descriptive filenames (e.g., `forest-view.jpg`, `historical-map.png`)
 
 
-3. **Learn the components** from the [ScrollStory documentation](/docs/scrollstories/):
+3. **Learn the components** from the [ScrollStory documentation](docs/scrollstories/):
    - How to add background images
    - How to switch between images
    - How to create side-scrolling sections
@@ -142,8 +142,8 @@ See the [Using AI](docs/using-ai/) guide for tips.
 
 Once you're comfortable working with your site:
 1. **If you want, delete this file** (`instructions.md`)
-2. **Remove it from the top nav** Remove the title and url lines (in `_data/top-nav.yml`)
-3. **Remove the docs link from the top nav** Remove the title and url lines (in `_data/top-nav.yml`)
+2. **Remove it from the top nav** Remove the title and url lines (in `_data/nav-top.yml`)
+3. **Remove the docs link from the top nav** Remove the title and url lines (in `_data/nav-top.yml`)
  
 ---
 

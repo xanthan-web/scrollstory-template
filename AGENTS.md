@@ -101,7 +101,7 @@ When it is deleted, its entry in `_data/nav-top.yml` has to go too.
 ### Where things are
 
 **The essay is the homepage**, `index.md`. It ships as a demo called "The
-Forest" that uses every ScrollStory component at least once. The owner replaces
+Forest" that uses most of the scrolling effects at least once. The owner replaces
 it with their own.
 
 **Its pictures** are in `images/` beside it, so the essay calls them
@@ -170,7 +170,8 @@ it picks up changes to this file.
 - **Put the owner's styling in a theme file, not in `base.css`.** Copy
   `assets/css/themes/simple-theme.css` to `assets/css/themes/<name>.css`,
   override the variables there, and set `theme_css: <name>` in `_config.yml`.
-  The ready-made themes are `canyon-wall`, `dark-energy` and `terra-cotta`. See
+  The ready-made themes are `canyon-wall`, `dark-energy`, `terra-cotta`, `folio`,
+  `studio` and `poster`. See
   `docs/reference/themes.md` and `docs/reference/colors-and-fonts.md`.
 - Themes override the semantic variables. Don't hardcode hex colors in pages or
   in rules, and don't use the raw palette names (`--sage`, `--golden-clay`)

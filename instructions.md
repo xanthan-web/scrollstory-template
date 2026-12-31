@@ -12,7 +12,7 @@ This page guides you through customizing this template for your own ScrollStory 
 This template includes:
 - **The essay itself, as your homepage** (`index.md`). A visitor lands in the
   scrollstory rather than on a page describing one. It ships as a demo called
-  "The Forest" that uses every ScrollStory component at least once.
+  "The Forest" that uses most of the scrolling effects at least once.
 - **Its images** in `images/` at the top level, next to `index.md`
 - **About page** for general information about you or your project (`about.md`)
 - **Bibliography page** for your sources (`bibliography.md`)
@@ -36,7 +36,7 @@ AI is especially useful for:
 - Troubleshooting broken Liquid tags
 - Explaining what any component parameter does
 
-The [ScrollStory documentation](docs/scrollstories/) shows every component with its full parameter list—paste relevant sections into your AI conversation as needed.
+The [Component Library](docs/reference/component-library#scrollstory-components) lists every component with its parameters, and the [ScrollStory guides](docs/scrollstories/) show them at work. Paste relevant sections into your AI conversation as needed.
 
 
 ## Start Editing!

@@ -10,4 +10,4 @@ layout: default
   here. The Navigation guide, under Interactive Maps, has the settings.
 {% endcomment %}
 
-{% include nav/map.html height="70vh" %}
+{% include nav/map.html id="page-map" height="70vh" %}
